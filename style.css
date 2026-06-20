@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    font-family: arial;
+    border: border box;
+    
+}
+body{
+    background-color: rgb(1, 1, 36);
+}
+.navbar{
+    height:80px ;
+    width: 100%;
+     
+}
+.logo{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height:80px ;
+    width: 100%;
+    background-color:rgb(26, 26, 96);
+    
+}
+.logo h2{
+    color: white;
+    font-size: 25px;
+    font-weight: 400;
+    margin-right: 30px;
+    margin-left: 100px;
+}
+.logo p{
+    font-size: 15px;
+    color: white;
+    font-weight: 100px;
+    
+    
+}
+
+.home{
+    margin-left: 350px;
+}
+.background{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;}
+.left{
+    height: 460px;
+    width: 500px;
+    margin-top: 30px;
+   
+
+}
+.right{
+   
+    height: 460px;
+    width: 500px;
+    margin-top: 30px;
+}
+.left p{
+    color: white;
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 10px
+   
+}
+
+.purpal{
+    color: purple;
+
+    }
+    
+
+.pera{
+    margin-top: 150px;
+}
+.hr{
+    margin-left: 70px;
+    margin-right: 70px;
+
+    margin-top: 30px;
+}
+.buttons{
+     padding-top: 25px;
+    
+}
+.button1{
+    background-color: rgb(130, 47, 207);
+    border: 2px solid white;
+    border-radius: 3px;
+    font-size: 20px;
+    color: white;
+    
+   
+}
+.button2{
+    background-color: rgb(130, 47, 207);
+    border: 2px solid white;
+    border-radius: 3px;
+    font-size: 20px;
+    color: white;
+    
+    
+} 
+
+
+
+
+.button2:hover{
+    background-color: purple;
+    box-shadow: 0px 0px 10px white;
+}
+.button1:hover{
+    background-color: purple;
+    box-shadow: 0px 0px 10px white;
+}
+.right img{
+    height: 430px;
+    width: 430px;
+    margin-top: 30px;
+    box-shadow: 0px 0px 50px rgb(15, 15, 136); 
+    background-size: cover;
+    border-radius: 50%;
+
+}
+.work{
+    color: white;
+    margin-left: 150px;
+    margin-top: 45px;
+    margin-bottom: 20px;
+    
+}
+.hr2{
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 70px;
+    margin-bottom: 20px;
+    border: 1px solid white;
+}
+.skill{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.box1, .box2, .box3, .box4, .box5{
+    height: 300px;
+    width: 250px;
+    border-radius: 10px;
+    margin-top: 150px;
+    margin-bottom: 200px;
+    box-shadow: 0px 0px 100px rgb(5, 5, 76);
+    
+}
+.box1 h4, .box2 h4, .box3 h4, .box4 h4, .box5 h4{
+    color: white;
+    text-align: center;
+    margin-top: 10px;
+    text-decoration: underline;
+   
+    
+   
+}
+.box1 img, .box2 img, .box3 img, .box4 img, .box5 img{
+    width: 30px;
+    height: 30px;
+    background-size: cover;
+    margin-top: 15px;
+    margin-left: 10px;
+
+}
+.box2 img{
+    width: 40px;
+    height: 40px;
+    margin-top: px;
+}
+.box1 img{
+    width: 35px;
+    height: 35px;
+    margin-top: px;
+}
+.box4 img{
+    border-radius: 50%;
+}
+
+.text, .text1, .text2, .text3{
+    color: white;
+    font-size: 13px;
+    margin-top: 50px;
+    margin-left: 25px;
+    margin-right: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+footer{
+    margin-top: 15px;
+    
+}
+
+.big{
+    height: 300px;
+    background-color:black;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.big1{
+    margin-top: 60px;
+    margin-right: 60px;
+}
+.big2{
+    margin-top: 60px;
+}
+
+.big3{
+    margin-top: 60px;
+}
+
+.big4{
+    margin-top: 60px;
+}
+.big1 p{
+    margin-top: 15px;
+    color: #cccccc;
+}
+.big2 p{
+    margin-top: 15px;
+    color: #cccccc;
+}
+
+.big3 p{
+    margin-top: 15px;
+    color: #cccccc;
+}
+
+.big4 p{
+    margin-top: 15px;
+    color: #cccccc;
+}
